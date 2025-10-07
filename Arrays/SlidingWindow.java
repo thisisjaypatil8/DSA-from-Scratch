@@ -1,7 +1,8 @@
 import java.util.HashSet;
 import java.util.Set;
-// 🧠 Find the maximum sum subarray of size K.
+
 public class SlidingWindow {
+    // 🧠 Find the maximum sum subarray of size K.
     public static int maxSumSubArray(int[] arr, int k){
         int maxSum = 0;
         int windowSum = 0;
